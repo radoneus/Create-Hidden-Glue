@@ -1,0 +1,11 @@
+{
+  "item.invincibleglue.invisible_super_glue": "Hidden Super Glue",
+  "item.invincibleglue.invisible_super_glue.tooltip.1": "Creates hidden Create glue links.",
+  "item.invincibleglue.invisible_super_glue.tooltip.2": "Placed links stay invisible to normal glue highlights.",
+  "item.invincibleglue.invisible_super_glue.tooltip.3": "Use it like regular Create Super Glue.",
+  "item.invincibleglue.invisible_honey_glue": "Hidden Honey Glue",
+  "item.invincibleglue.invisible_honey_glue.tooltip.1": "Creates hidden Aeronautics honey glue areas.",
+  "item.invincibleglue.invisible_honey_glue.tooltip.2": "Placed areas stay invisible to normal honey highlights.",
+  "item.invincibleglue.invisible_honey_glue.tooltip.3": "Right-click two blocks to bind the selected area.",
+  "itemGroup.invincibleglue.create_hidden": "Create: Hidden"
+}

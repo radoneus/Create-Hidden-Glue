@@ -1,0 +1,11 @@
+{
+  "item.invincibleglue.invisible_super_glue": "Прихований суперклей",
+  "item.invincibleglue.invisible_super_glue.tooltip.1": "Створює приховані склейки Create.",
+  "item.invincibleglue.invisible_super_glue.tooltip.2": "Поставлені склейки не видно через звичайне підсвічування клею.",
+  "item.invincibleglue.invisible_super_glue.tooltip.3": "Використовується як звичайний суперклей Create.",
+  "item.invincibleglue.invisible_honey_glue": "Прихований медовий клей",
+  "item.invincibleglue.invisible_honey_glue.tooltip.1": "Створює приховані області медового клею Aeronautics.",
+  "item.invincibleglue.invisible_honey_glue.tooltip.2": "Поставлені області не видно через звичайне підсвічування honey glue.",
+  "item.invincibleglue.invisible_honey_glue.tooltip.3": "Натисни ПКМ по двох блоках, щоб скріпити вибрану область.",
+  "itemGroup.invincibleglue.create_hidden": "Create: Hidden"
+}

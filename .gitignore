@@ -1,0 +1,33 @@
+# Gradle / build output
+.gradle/
+build/
+out/
+run/
+runs/
+
+# IDE / editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Local automation/session folders
+.agents/
+.codex/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Local Minecraft mod dependencies.
+# Keep these outside git; see libs/README.md.
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# OS files
+.DS_Store
+Thumbs.db

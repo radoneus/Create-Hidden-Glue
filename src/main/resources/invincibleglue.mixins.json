@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.rudi.invincibleglue.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HoneyGlueClientHandlerMixin",
+    "SuperGlueEntityMixin",
+    "SuperGlueSelectionPacketMixin",
+    "SuperGlueSelectionHandlerMixin"
+  ],
+  "mixins": [
+    "HoneyGlueEntityMixin",
+    "HoneyGlueSpawnPacketMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
